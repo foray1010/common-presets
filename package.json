@@ -21,7 +21,7 @@
     "@babel/runtime": "7.29.10",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
-    "@types/node": "22.20.8",
+    "@types/node": "26.6.12",
     "concurrently": "10.1.0",
     "eslint": "10.17.0",
     "husky": "9.1.7",
